@@ -18,6 +18,7 @@ domains.
 | **rl-env-qa** | Audits an RL-environment task set before training. It finds tasks that give no learning signal, graders that pay for degenerate output, near-duplicate tasks, and graders that disagree with themselves. |
 | **annotation-qa-toolkit** | Chance-corrected agreement (Cohen's κ, Fleiss' κ, Krippendorff's α), plus diagnostics that locate *where* disagreement lives: which items, categories, and annotator pairs. That decides whether you retrain an annotator or rewrite a guideline. Every metric carries a bootstrap interval, because a kappa of 0.71 on 60 items is not the same result as a kappa of 0.71 on 6,000. |
 | **physics-sims** | Six classical and quantum simulations in NumPy/SciPy. Every one verifies itself against an analytic result, a conservation law, or a convergence test, and the checks run in pytest. |
+| **[soc-detection-lab](https://github.com/siben-t/soc-detection-lab)** | Five small SOC analyst labs: an SSH brute-force detector for Linux auth logs, a phishing email analyzer, a PCAP analyzer for port scans, beaconing and DNS tunneling, eight Sigma rules for Windows with a rule tester, and incident response playbooks. Each detector is tested against planted attacks and the harmless look-alikes next to them, and every alert maps to MITRE ATT&CK. |
 
 Each repo runs on synthetic data with known answers, and its tests assert that the tool
 recovers them.
